@@ -170,57 +170,78 @@
 
         // សម្រាប់បង្ហាញមាតិកាស្របតាម ID របស់មេរៀន
         function renderLesson(lessonId) {
-            contentContainer.innerHTML = '';
-            
-            const selectedLesson = lessonData.find(l => l.id === lessonId);
-            if (!selectedLesson) return;
+    contentContainer.innerHTML = '';
 
-            selectedLesson.category.forEach((cat, index) => {
-                const section = document.createElement('div');
-                section.className = "mb-8";
-                
-                // បង្កើត ID ពិសេសសម្រាប់ Category នីមួយៗដោយផ្អែកលើ lessonId និង index
-                const gridId = `grid-${selectedLesson.id}-${index}`;
+    const selectedLesson = lessonData.find(l => l.id === lessonId);
+    if (!selectedLesson) return;
 
-                section.innerHTML = `
-                    <div class="mb-4 text-center sm:text-left">
-                        <h2 class="text-xl font-bold text-amber-800 bg-amber-200 py-2 px-4 rounded-xl inline-block shadow-sm">
-                            ${cat.name}
-                        </h2>
-                    </div>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6" id="${gridId}"></div>
-                `;
-                
-                contentContainer.appendChild(section);
+    selectedLesson.category.forEach((cat, index) => {
+        const section = document.createElement('div');
+        section.className = "mb-6";
 
-                // ទាញយក Grid តាមរយៈ ID ថ្មីដែលបានបង្កើត
-                const gridContainer = document.getElementById(gridId);
+        const gridId = `grid-${selectedLesson.id}-${index}`;
+        const arrowId = `arrow-${selectedLesson.id}-${index}`;
 
-                cat.words.forEach((item) => {
-                    const card = document.createElement('div');
-                    card.className = "bg-white border-4 border-emerald-300 rounded-3xl p-5 flex flex-col items-center justify-between shadow-md hover:shadow-xl hover:border-emerald-400 transition-all transform hover:-translate-y-1 active:scale-95 cursor-pointer";
-                    
-                    card.innerHTML = `
-                        <div class="text-7xl my-2 selection:bg-transparent">${item.emoji}</div>
-                        <h3 class="text-5xl font-bold text-slate-700 tracking-wide my-2">${item.word}</h3>
-                        <button class="mt-2 bg-emerald-400 text-white rounded-full p-2 border-2 border-white shadow-sm flex items-center justify-center w-11 h-11 pointer-events-none">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-                                <path fill-rule="evenodd" d="M9.383 3.076A1 1 0 0110 4v12a1 1 0 01-1.707.707L4.586 13H3a1 1 0 01-1-1V8a1 1 0 011-1h1.586l3.657-3.657a1 1 0 011.14-.267zM15.707 5.293a1 1 0 010 1.414 4 4 0 000 5.657 1 1 0 01-1.414-1.414 2 2 0 000-2.829 1 1 0 011.414-1.414z" clip-rule="evenodd" />
-                            </svg>
-                        </button>
-                    `;
+        // ឧទាហរណ៍៖ បើកតែ category ដំបូងស្រាប់ (បើចង់បិទទាំងអស់ ដូរជា false)
+        const isOpenByDefault = index === 0;
 
-                    card.addEventListener('click', () => {
-                        const sound = new Audio(item.Audio);
-                        sound.play().catch(error => {
-                            console.log("Error playing audio:", error);
-                        });
-                    });
+        section.innerHTML = `
+            <div class="mb-4 text-center sm:text-left">
+                <button
+                    type="button"
+                    aria-expanded="${isOpenByDefault}"
+                    aria-controls="${gridId}"
+                    class="toggle-category inline-flex items-center gap-3 text-xl font-bold text-amber-800 bg-amber-200 hover:bg-amber-300 py-2 px-4 rounded-xl shadow-sm transition cursor-pointer select-none"
+                >
+                    <span>${cat.name}</span>
+                    <span id="${arrowId}" class="text-sm transition-transform duration-200 ${isOpenByDefault ? 'rotate-180' : ''}">▼</span>
+                </button>
+            </div>
+            <div
+                id="${gridId}"
+                class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 ${isOpenByDefault ? '' : 'hidden'}"
+            ></div>
+        `;
 
-                    gridContainer.appendChild(card);
+        contentContainer.appendChild(section);
+
+        const toggleBtn = section.querySelector('.toggle-category');
+        const gridContainer = document.getElementById(gridId);
+        const arrowEl = document.getElementById(arrowId);
+
+        toggleBtn.addEventListener('click', () => {
+            const isHidden = gridContainer.classList.toggle('hidden');
+            const expanded = !isHidden;
+            toggleBtn.setAttribute('aria-expanded', String(expanded));
+            arrowEl.classList.toggle('rotate-180', expanded);
+        });
+
+        cat.words.forEach((item) => {
+            const card = document.createElement('div');
+            card.className = "bg-white border-4 border-emerald-300 rounded-3xl p-5 flex flex-col items-center justify-between shadow-md hover:shadow-xl hover:border-emerald-400 transition-all transform hover:-translate-y-1 active:scale-95 cursor-pointer";
+
+            card.innerHTML = `
+                <div class="text-7xl my-2 selection:bg-transparent">${item.emoji}</div>
+                <h3 class="text-5xl font-bold text-slate-700 tracking-wide my-2">${item.word}</h3>
+                <button type="button" class="mt-2 bg-emerald-400 text-white rounded-full p-2 border-2 border-white shadow-sm flex items-center justify-center w-11 h-11 pointer-events-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M9.383 3.076A1 1 0 0110 4v12a1 1 0 01-1.707.707L4.586 13H3a1 1 0 01-1-1V8a1 1 0 011-1h1.586l3.657-3.657a1 1 0 011.14-.267zM15.707 5.293a1 1 0 010 1.414 4 4 0 000 5.657 1 1 0 01-1.414-1.414 2 2 0 000-2.829 1 1 0 011.414-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+            `;
+
+            card.addEventListener('click', () => {
+                const sound = new Audio(item.Audio);
+                sound.play().catch(error => {
+                    console.log("Error playing audio:", error);
                 });
             });
-        }
+
+            gridContainer.appendChild(card);
+        });
+    });
+}
+
 
         // បង្កើតប៊ូតុង Tabs ស្វ័យប្រវត្តិ
         function renderTabs() {

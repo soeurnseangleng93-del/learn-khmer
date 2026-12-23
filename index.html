@@ -324,7 +324,20 @@
 
         const tabsContainer = document.getElementById('tabs-container');
         const contentContainer = document.getElementById('content-container');
-        let currentAudio = null;
+let currentAudio = null;
+const audioCache = new Map();
+
+function getCachedAudio(src) {
+    if (!audioCache.has(src)) {
+        const audio = new Audio(src);
+        audio.preload = "auto";
+        audio.addEventListener("error", () => {
+            console.error("Audio file not found / failed to load:", src);
+        }, { once: true });
+        audioCache.set(src, audio);
+    }
+    return audioCache.get(src);
+}
 
 function playSound(src) {
     if (!src) return;
@@ -334,15 +347,15 @@ function playSound(src) {
         currentAudio.currentTime = 0;
     }
 
-    currentAudio = new Audio(src);
-    currentAudio.addEventListener("error", () => {
-        console.error("Audio file not found / failed to load:", src);
-    }, { once: true });
+    const audio = getCachedAudio(src);
+    currentAudio = audio;
+    audio.currentTime = 0;
 
-    currentAudio.play().catch(error => {
+    audio.play().catch(error => {
         console.error("Playback blocked or failed:", src, error);
     });
 }
+
 
 
         // សម្រាប់បង្ហាញមាតិកាស្របតាម ID របស់មេរៀន
@@ -470,10 +483,8 @@ if (Array.isArray(cat.blends) && cat.blends.length > 0) {
             `;
 
             card.addEventListener('click', () => {
-                const sound = new Audio(item.Audio);
-                sound.play().catch(error => {
-                    console.log("Error playing audio:", error);
-                });
+                playSound(item.Audio);
+                
             });
 
             gridContainer.appendChild(card);

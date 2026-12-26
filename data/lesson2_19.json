@@ -1,0 +1,23 @@
+{
+    "id": "lesson2",
+    "title": "មេរៀនទី២: ប្រកប",
+    "category": [
+        {
+                        "name": "១៩-ប្រកបនឹង ញ ញ់",
+                        "words": [
+                            { "word": "ឃើញ", "emoji": "", "Audio": "audio/p_3_4/1.m4a" },
+                            { "word": "ជំនាញ", "emoji": "", "Audio": "audio/p_3_4/2.m4a" },
+                            { "word": "កំណាញ់", "emoji": "", "Audio": "audio/p_3_4/3.m4a" },
+                            { "word": "ទំនិញ", "emoji": "", "Audio": "audio/p_3_4/4.m4a" },
+                            { "word": "ចុះចាញ់", "emoji": "", "Audio": "audio/p_3_4/5.m4a" },
+                            { "word": "ពេញលេញ", "emoji": "", "Audio": "audio/p_3_4/6.m4a" },
+                            { "word": "សំណាញ់", "emoji": "", "Audio": "audio/p_3_4/7.m4a" },
+                            { "word": "បំពេញ", "emoji": "", "Audio": "audio/p_3_4/8.m4a" },
+                            { "word": "ចំណេញ", "emoji": "", "Audio": "audio/p_3_4/9.m4a" },
+                            { "word": "បរបាញ់", "emoji": "", "Audio": "audio/p_3_4/10.m4a" },
+                            { "word": "ជំនួញ", "emoji": "", "Audio": "audio/p_3_4/11.m4a" },
+                            { "word": "រួញរា", "emoji": "", "Audio":"audio/p_3_4/12.m4a" }
+                        ]
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "id": "lesson1",
+                "title": "មេរៀនទី១: ព្យញ្ជនៈផ្សំស្រៈ",
+                "category": [
+                    {
+                        "name": "1-ព្យញ្ជនៈ កខចឆ ផ្សំស្រៈ",
+                        "blends": [
+                            {
+                                "consonant": "ខ", "consonantAudio": "audio/b_1_1/kh1.m4a", "vowel": "េ", "vowelAudio": "audio/b_1_1/ei1.m4a",
+                                "result": "ខេ", "Audio": "audio/b_1_1/kh1_ei1.m4a"},
+                            {
+                                "consonant": "ក", "consonantAudio": "audio/b_1_1/k1.m4a", "vowel": "ោ", "vowelAudio": "audio/b_1_1/our1.m4a",
+                                "result": "កោ", "Audio": "audio/b_1_1/k1_our1.m4a"},
+                            {
+                                "consonant": "ខ", "consonantAudio": "audio/b_1_1/kh1.m4a", "vowel": "ែ", "vowelAudio": "audio/b_1_1/ae1.m4a",
+                                "result": "ខែ", "Audio": "audio/b_1_1/kh1_ae1.m4a"},
+                            {
+                                "consonant": "ឆ", "consonantAudio": "audio/b_1_1/chh1.m4a", "vowel": "ោ", "vowelAudio": "audio/b_1_1/our1.m4a",
+                                "result": "ឆោ", "Audio": "audio/b_1_1/chh1_our1.m4a"},
+                            {
+                                "consonant": "ខ", "consonantAudio": "audio/b_1_1/kh1.m4a", "vowel": "ោះ", "vowelAudio": "audio/b_1_1/uoh1.m4a",
+                                "result": "ខោះ", "Audio": "audio/b_1_1/kh1_uoh1.m4a"},
+                            {
+                                "consonant": "ក", "consonantAudio": "audio/b_1_1/k1.m4a", "vowel": "ា", "vowelAudio": "audio/b_1_1/a1.m4a",
+                                "result": "កា", "Audio": "audio/b_1_1/k1_a1.m4a"},
+                            {
+                                "consonant": "ក", "consonantAudio": "audio/b_1_1/k1.m4a", "vowel": "េ", "vowelAudio": "audio/b_1_1/ei1.m4a",
+                                "result": "កេ", "Audio": "audio/b_1_1/k1_ei1.m4a"},
+                            {
+                                "consonant": "ក", "consonantAudio": "audio/b_1_1/k1.m4a", "vowel": "ៃ", "vowelAudio": "audio/b_1_1/ai1.m4a",
+                                "result": "កៃ", "Audio": "audio/b_1_1/k1_ai1.m4a"},
+                            {
+                                "consonant": "ឆ", "consonantAudio": "audio/b_1_1/chh1.m4a", "vowel": "ី", "vowelAudio": "audio/b_1_1/ey1.m4a",
+                                "result": "ឆី", "Audio": "audio/b_1_1/chh1_ey1.m4a"},
+                            {
+                                "consonant": "ឆ", "consonantAudio": "audio/b_1_1/chh1.m4a", "vowel": "េះ", "vowelAudio": "audio/b_1_1/eh1.m4a",
+                                "result": "ឆេះ", "Audio": "audio/b_1_1/chh1_eh1.m4a"
+                            },
+                            {
+                                "consonant": "ក", "consonantAudio": "audio/b_1_1/k1.m4a", "vowel": "ឺ", "vowelAudio": "audio/b_1_1/eu1.m4a",
+                                "result": "កឺ", "Audio": "audio/b_1_1/k1_eu1.m4a"},
+                            {
+                                "consonant": "ច", "consonantAudio": "audio/b_1_1/ch1.m4a", "vowel": "ុះ", "vowelAudio": "audio/b_1_1/oh1.m4a",
+                                "result": "ចុះ", "Audio": "audio/b_1_1/ch1_oh1.m4a"},
+                            {
+                                "consonant": "ក", "consonantAudio": "audio/b_1_1/k1.m4a", "vowel": "ះ", "vowelAudio": "audio/b_1_1/ah1.m4a",
+                                "result": "កះ", "Audio": "audio/b_1_1/k1_ah1.m4a"},
+                            {
+                                "consonant": "ច", "consonantAudio": "audio/b_1_1/ch1.m4a", "vowel": "ើ", "vowelAudio":"audio/b_1_1/aoe1.m4a",
+                                "result": "ចើ", "Audio":"audio/b_1_1/ch1_aoe1.m4a"}
+                            ],
+                        "words": [
+                            { "word": "កកេរ", "emoji": "", "Audio": "audio/korke.m4a" },
+                            { "word": "ឆាឆៅ", "emoji": "", "Audio": "audio/charchav.m4a" },
+                            { "word": "ចរចា", "emoji": "", "Audio": "audio/chorchar.m4a" },
+                            { "word": "កែខៃ", "emoji": "", "Audio": "audio/kaekhai.m4a" },
+                            { "word": "ឆេះខោ", "emoji": "", "Audio": "audio/cheskhou.m4a" },
+                            { "word": "ខះក", "emoji": "", "Audio": "audio/kharskor.m4a" },
+                            { "word": "កកូរ", "emoji": "", "Audio": "audio/7.m4a" },
+                            { "word": "កករ", "emoji": "", "Audio": "audio/8.m4a" },
+                            { "word": "ចៅកែ", "emoji": "", "Audio": "audio/9.m4a" },
+                            { "word": "កកោះ", "emoji": "", "Audio": "audio/10.m4a" },
+                            { "word": "កុះករ", "emoji": "", "Audio": "audio/11.m4a" },
+                            { "word": "កកែកករ", "emoji": "", "Audio": "audio/12.m4a" }
+                        ]                           
+                    }
+                ]
+}
+        

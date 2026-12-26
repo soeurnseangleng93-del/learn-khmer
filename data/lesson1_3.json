@@ -1,0 +1,23 @@
+{
+    "id" : "lesson1",
+    "title": "មេរៀនទី១: ព្យញ្ជនៈផ្សំស្រៈ",
+    "category": [
+                 {
+                    "name": "4 ព្យញ្ជនៈ ហ ឡ អ ផ្សំស្រៈ",
+                    "words": [
+                        { "word": "អាហារ", "emoji": "", "Audio": "audio/p_1_4/1.m4a" },
+                        { "word": "ហូរហែ", "emoji": "", "Audio": "audio/p_1_4/2.m4a" },
+                        { "word": "អាសូរ", "emoji": "", "Audio": "audio/p_1_4/3.m4a" },
+                        { "word": "ឡេះឡោះ", "emoji": "", "Audio": "audio/p_1_4/4.m4a" },
+                        { "word": "កៅអី", "emoji": "", "Audio": "audio/p_1_4/5.m4a" },
+                        { "word": "អំបោះ", "emoji": "", "Audio": "audio/p_1_4/6.m4a" },
+                        { "word": "សំឡី", "emoji": "", "Audio": "audio/p_1_4/7.m4a" },
+                        { "word": "ហោះហើរ", "emoji": "", "Audio": "audio/p_1_4/8.m4a" },
+                        { "word": "អាកោ", "emoji": "", "Audio": "audio/p_1_4/9.m4a" },
+                        { "word": "ចៅហៃ", "emoji": "", "Audio": "audio/p_1_4/10.m4a" },
+                        { "word": "ឡូឡា", "emoji": "", "Audio": "audio/p_1_4/11.m4a" },
+                        { "word": "អាសា", "emoji": "", "Audio": "audio/p_1_4/12.m4a" }
+                        ]
+                    } 
+    ]      
+}

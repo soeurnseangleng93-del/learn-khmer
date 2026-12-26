@@ -47,507 +47,331 @@
     </div>
 
     <script>
-        // ទិន្នន័យមេរៀន (អ្នកអាចបន្ថែមមេរៀនទី២ ទី៣ ចូលទីនេះបាន)
-        const lessonData = [
-            {
-                id: "lesson1",
-                title: "មេរៀនទី១: ព្យញ្ជនៈផ្សំស្រៈ",
-                category: [
-                    {
-                        name: "1-ព្យញ្ជនៈ កខចឆ ផ្សំស្រៈ",
-                        blends: [
-                            {
-                                consonant: "ខ",consonantAudio: "audio/b_1_1/kh1.m4a",vowel: "េ",vowelAudio: "audio/b_1_1/ei1.m4a",
-                                result: "ខេ", Audio: "audio/b_1_1/kh1_ei1.m4a"},
-                            {
-                                consonant: "ក",consonantAudio: "audio/b_1_1/k1.m4a",vowel: "ោ",vowelAudio: "audio/b_1_1/our1.m4a",
-                                result: "កោ", Audio: "audio/b_1_1/k1_our1.m4a"},
-                            {
-                                consonant: "ខ",consonantAudio: "audio/b_1_1/kh1.m4a",vowel: "ែ",vowelAudio: "audio/b_1_1/ae1.m4a",
-                                result: "ខែ", Audio: "audio/b_1_1/kh1_ae1.m4a"},
-                            {
-                                consonant: "ឆ",consonantAudio: "audio/b_1_1/chh1.m4a",vowel: "ោ",vowelAudio: "audio/b_1_1/our1.m4a",
-                                result: "ឆោ", Audio: "audio/b_1_1/chh1_our1.m4a"},
-                            {
-                                consonant: "ខ",consonantAudio: "audio/b_1_1/kh1.m4a",vowel: "ោះ",vowelAudio: "audio/b_1_1/uoh1.m4a",
-                                result: "ខោះ", Audio: "audio/b_1_1/kh1_uoh1.m4a"},
-                            {
-                                consonant: "ក",consonantAudio: "audio/b_1_1/k1.m4a",vowel: "ា",vowelAudio: "audio/b_1_1/a1.m4a",
-                                result: "កា", Audio: "audio/b_1_1/k1_a1.m4a"},
-                            {
-                                consonant: "ក",consonantAudio: "audio/b_1_1/k1.m4a",vowel: "េ",vowelAudio: "audio/b_1_1/ei1.m4a",
-                                result: "កេ", Audio: "audio/b_1_1/k1_ei1.m4a"},
-                            {
-                                consonant: "ក",consonantAudio: "audio/b_1_1/k1.m4a",vowel: "ៃ",vowelAudio: "audio/b_1_1/ai1.m4a",
-                                result: "កៃ", Audio: "audio/b_1_1/k1_ai1.m4a"},
-                            {
-                                consonant: "ឆ",consonantAudio: "audio/b_1_1/chh1.m4a",vowel: "ី",vowelAudio: "audio/b_1_1/ey1.m4a",
-                                result: "ឆី", Audio: "audio/b_1_1/chh1_ey1.m4a"},
-                            {
-                                consonant: "ឆ",consonantAudio: "audio/b_1_1/chh1.m4a",vowel: "េះ",vowelAudio: "audio/b_1_1/eh1.m4a",
-                                result: "ឆេះ", Audio: "audio/b_1_1/chh1_eh1.m4a"
-                            },
-                            {
-                                consonant: "ក",consonantAudio: "audio/b_1_1/k1.m4a",vowel: "ឺ",vowelAudio: "audio/b_1_1/eu1.m4a",
-                                result: "កឺ", Audio: "audio/b_1_1/k1_eu1.m4a"},
-                            {
-                                consonant: "ច",consonantAudio: "audio/b_1_1/ch1.m4a",vowel: "ុះ",vowelAudio: "audio/b_1_1/oh1.m4a",
-                                result: "ចុះ", Audio: "audio/b_1_1/ch1_oh1.m4a"},
-                            {
-                                consonant: "ក",consonantAudio: "audio/b_1_1/k1.m4a",vowel: "ះ",vowelAudio: "audio/b_1_1/ah1.m4a",
-                                result: "កះ", Audio: "audio/b_1_1/k1_ah1.m4a"},
-                            {
-                                consonant: "ច",consonantAudio: "audio/b_1_1/ch1.m4a",vowel: "ើ",vowelAudio: "audio/b_1_1/aoe1.m4a",
-                                result: "ចើ", Audio: "audio/b_1_1/ch1_aoe1.m4a"}
-                            ],
-                        words: [
-                            { word: "កកេរ", emoji: "", Audio: "audio/korke.m4a" },
-                            { word: "ឆាឆៅ", emoji: "", Audio: "audio/charchav.m4a" },
-                            { word: "ចរចា", emoji: "", Audio: "audio/chorchar.m4a" },
-                            { word: "កែខៃ", emoji: "", Audio: "audio/kaekhai.m4a" },
-                            { word: "ឆេះខោ", emoji: "", Audio: "audio/cheskhou.m4a" },
-                            { word: "ខះក", emoji: "", Audio: "audio/kharskor.m4a" },
-                            { word: "កកូរ", emoji: "", Audio: "audio/7.m4a" },
-                            { word: "កករ", emoji: "", Audio: "audio/8.m4a" },
-                            { word: "ចៅកែ", emoji: "", Audio: "audio/9.m4a" },
-                            { word: "កកោះ", emoji: "", Audio: "audio/10.m4a" },
-                            { word: "កុះករ", emoji: "", Audio: "audio/11.m4a" },
-                            { word: "កកែកករ", emoji: "", Audio: "audio/12.m4a" }
-                            ]                           
-                    },
-                    {
-                        name: "2-ព្យញ្ជនៈដឋណ ផ្សំស្រៈ",
-                        blends: [
-                            {
-                                consonant: "ឋ",consonantAudio: "audio/b_1_1/th1.m4a",vowel: "ោ",vowelAudio: "audio/b_1_1/our1.m4a",
-                                result: "ឋោ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ណ",consonantAudio: "audio/b_1_1/n1.m4a",vowel: "ៅ",vowelAudio: "audio/b_1_1/ao1.m4a",
-                                result: "ណៅ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ដ",consonantAudio: "audio/b_1_1/d1.m4a",vowel: "ឿ",vowelAudio: "audio/b_1_1/oeu1.m4a",
-                                result: "ដឿ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ឋ",consonantAudio: "audio/b_1_1/th1.m4a",vowel: "ើ",vowelAudio: "audio/b_1_1/aoe1.m4a",
-                                result: "ឋើ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ដ",consonantAudio: "audio/b_1_1/d1.m4a",vowel: "ុំ",vowelAudio: "audio/b_1_1/om1.m4a",
-                                result: "ដុំ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ឋ",consonantAudio: "audio/b_1_1/th1.m4a",vowel: "ី",vowelAudio: "audio/b_1_1/ey1.m4a",
-                                result: "ឋី", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ណ",consonantAudio: "audio/b_1_1/n1.m4a",vowel: "ាំ",vowelAudio: "audio/b_1_1/oam1.m4a",
-                                result: "ណាំ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ដ",consonantAudio: "audio/b_1_1/d1.m4a",vowel: "ៀ",vowelAudio: "audio/b_1_1/ear1.m4a",
-                                result: "ដៀ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ណ",consonantAudio: "audio/b_1_1/n1.m4a",vowel: "ៃ",vowelAudio: "audio/b_1_1/ai1.m4a",
-                                result: "ណៃ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ត",consonantAudio: "audio/b_1_1/t1.m4a",vowel: "ោ",vowelAudio: "audio/b_1_1/our1.m4a",
-                                result: "តោ", Audio: "audio/b_1_1/.m4a"
-                            },
-                            {
-                                consonant: "ឋ",consonantAudio: "audio/b_1_1/th1.m4a",vowel: "ះ",vowelAudio: "audio/b_1_1/ah1.m4a",
-                                result: "ឋះ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ណ",consonantAudio: "audio/b_1_1/n1.m4a",vowel: "ុះ",vowelAudio: "audio/b_1_1/oh1.m4a",
-                                result: "ណុះ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ឋ",consonantAudio: "audio/b_1_1/th1.m4a",vowel: "ឿ",vowelAudio: "audio/b_1_1/oeu1.m4a",
-                                result: "ឋឿ", Audio: "audio/b_1_1/.m4a"},
-                            {
-                                consonant: "ដ",consonantAudio: "audio/b_1_1/d1.m4a",vowel: "ឺ",vowelAudio: "audio/b_1_1/eu1.m4a",
-                                result: "ដឺ", Audio: "audio/b_1_1/.m4a"}
-                            ],
-                        words: [
-                            { word: "ឋិតិ", emoji: "", Audio: "audio/p_1_2/1.m4a" },
-                            { word: "ចំណី", emoji: "", Audio: "audio/p_1_2/2.m4a" },
-                            { word: "ដុំដី", emoji: "", Audio: "audio/p_1_2/3.m4a" },
-                            { word: "តាខេ", emoji: "", Audio: "audio/p_1_2/4.m4a" },
-                            { word: "ចៅឋូ", emoji: "", Audio: "audio/p_1_2/5.m4a" },
-                            { word: "កដៃ", emoji: "", Audio: "audio/p_1_2/6.m4a" },
-                            { word: "ចៅតូ", emoji: "", Audio: "audio/p_1_2/7.m4a" },
-                            { word: "ដោះដូរ", emoji: "", Audio: "audio/p_1_2/8.m4a" },
-                            { word: "ដំណាំ", emoji: "", Audio: "audio/p_1_2/9.m4a" },
-                            { word: "ចំណេះ", emoji: "", Audio: "audio/p_1_2/10.m4a" },
-                            { word: "ចំណុះ", emoji: "", Audio: "audio/p_1_2/11.m4a" },
-                            { word: "តេះតោះ", emoji: "", Audio: "audio/p_1_2/12.m4a" }
-                        ]
-                    },
-                    {
-                        name: "3-ព្យញ្ជនៈ ថ ផ ស ប ផ្សំស្រៈ",
-                         blends: [
-                            {
-                                consonant: "ថ",consonantAudio: "audio/b_1_1/thh1.m4a",vowel: "ូ",vowelAudio: "audio/b_1_1/ou1.m4a",
-                                result: "ថូ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ប",consonantAudio: "audio/b_1_1/b1.m4a",vowel: "ា",vowelAudio: "audio/b_1_1/a1.m4a",
-                                result: "បា", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ផ",consonantAudio: "audio/b_1_1/ph1.m4a",vowel: "ាំ",vowelAudio: "audio/b_1_1/oam1.m4a",
-                                result: "ផាំ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ស",consonantAudio: "audio/b_1_1/s.m4a",vowel: "ៀ",vowelAudio: "audio/b_1_1/ear1.m4a",
-                                result: "សៀ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ផ",consonantAudio: "audio/b_1_1/ph1.m4a",vowel: "ឹ",vowelAudio: "audio/b_1_1/eo1.m4a",
-                                result: "ផឹ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ស",consonantAudio: "audio/b_1_1/s.m4a",vowel: "ើ",vowelAudio: "audio/b_1_1/aoe1.m4a",
-                                result: "សើ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ប",consonantAudio: "audio/b_1_1/b1.m4a",vowel: "ើ",vowelAudio: "audio/b_1_1/aoe1.m4a",
-                                result: "បើ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ថ",consonantAudio: "audio/b_1_1/thh1.m4a",vowel: "ោ",vowelAudio: "audio/b_1_1/our1.m4a",
-                                result: "ថោ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ស",consonantAudio: "audio/b_1_1/s.m4a",vowel: "ឺ",vowelAudio: "audio/b_1_1/eu1.m4a",
-                                result: "សឺ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ផ",consonantAudio: "audio/b_1_1/ph1.m4a",vowel: "ៅ",vowelAudio: "audio/b_1_1/ao1.m4a",
-                                result: "ផៅ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ថ",consonantAudio: "audio/b_1_1/thh1.m4a",vowel: "ឿ",vowelAudio: "audio/b_1_1/oeu1.m4a",
-                                result: "ថឿ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ប",consonantAudio: "audio/b_1_1/b1.m4a",vowel: "ោ",vowelAudio: "audio/b_1_1/our1.m4a",
-                                result: "បោ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ថ",consonantAudio: "audio/b_1_1/thh1.m4a",vowel: "ោះ",vowelAudio: "audio/b_1_1/uoh1.m4a",
-                                result: "ថោះ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ស",consonantAudio: "audio/b_1_1/s.m4a",vowel: "ួ",vowelAudio: "audio/b_1_1/uo1.m4a",
-                                result: "សួ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ប",consonantAudio: "audio/b_1_1/b1.m4a",vowel: "ៃ",vowelAudio: "audio/b_1_1/ai1.m4a",
-                                result: "បៃ", Audio: "audio/b_1_1/.m4a"},
-                            {   consonant: "ផ",consonantAudio: "audio/b_1_1/ph1.m4a",vowel: "ះ",vowelAudio: "audio/b_1_1/ah1.m4a",
-                                result: "ផះ", Audio: "audio/b_1_1/.m4a"}
-                            ],
-                        words: [
-                            { word: "បី", emoji: "", Audio: "audio/P_1_3/1.m4a" }, // អ្នកអាចបន្ថែមពាក្យថ្មីនៅទីនេះ
-                            { word: "ផេះ", emoji: "", Audio: "audio/P_1_3/2.m4a" },
-                            { word: "ដំបែ", emoji: "", Audio: "audio/P_1_3/3.m4a" },
-                            { word: "សរសើរ", emoji: "", Audio: "audio/P_1_3/4.m4a" },
-                            { word: "ដំបៅ", emoji: "", Audio: "audio/P_1_3/5.m4a" },
-                            { word: "សំណួរ", emoji: "", Audio: "audio/P_1_3/6.m4a" },
-                            { word: "សំបោរ", emoji: "", Audio: "audio/P_1_3/7.m4a" },
-                            { word: "កាផា", emoji: "", Audio: "audio/P_1_3/8.m4a" },
-                            { word: "សំណើ", emoji: "", Audio: "audio/P_1_3/9.m4a" },
-                            { word: "ចៅបូ", emoji: "", Audio: "audio/P_1_3/10.m4a" },
-                            { word: "សរសរ", emoji: "", Audio: "audio/P_1_3/11.m4a" }
-                        ]
-                 },
-                 {
-                    name: "4 ព្យញ្ជនៈ ហ ឡ អ ផ្សំស្រៈ",
-                    words: [
-                        { word: "អាហារ", emoji: "", Audio: "audio/p_1_4/1.m4a" },
-                        { word: "ហូរហែ", emoji: "", Audio: "audio/p_1_4/2.m4a" },
-                        { word: "អាសូរ", emoji: "", Audio: "audio/p_1_4/3.m4a" },
-                        { word: "ឡេះឡោះ", emoji: "", Audio: "audio/p_1_4/4.m4a" },
-                        { word: "កៅអី", emoji: "", Audio: "audio/p_1_4/5.m4a" },
-                        { word: "អំបោះ", emoji: "", Audio: "audio/p_1_4/6.m4a" },
-                        { word: "សំឡី", emoji: "", Audio: "audio/p_1_4/7.m4a" },
-                        { word: "ហោះហើរ", emoji: "", Audio: "audio/p_1_4/8.m4a" },
-                        { word: "អាកោ", emoji: "", Audio: "audio/p_1_4/9.m4a" },
-                        { word: "ចៅហៃ", emoji: "", Audio: "audio/p_1_4/10.m4a" },
-                        { word: "ឡូឡា", emoji: "", Audio: "audio/p_1_4/11.m4a" },
-                        { word: "អាសា", emoji: "", Audio: "audio/p_1_4/12.m4a" }
-                        ]
-                    },
-                    {
-                    name: "5 ព្យញ្ជនៈ គឃង ផ្សំស្រៈ",
-                    words: [
-                        { word: "គឃៀរ", emoji: "", Audio: "" },
-                        { word: "ងីងើ", emoji: "", Audio: "" },
-                        { word: "សាគរ", emoji: "", Audio: "" },
-                        { word: "គគីរ", emoji: "", Audio: "" },
-                        { word: "ការងារ", emoji: "", Audio: "" },
-                        { word: "គឃារ", emoji: "", Audio: "" },
-                        { word: "ដំបៅងា", emoji: "", Audio: "" },
-                        { word: "សាគូ", emoji: "", Audio: "" },
-                        { word: "ចៅងី", emoji: "", Audio: "" },
-                        { word: "គោបា", emoji: "", Audio: "" },
-                        { word: "ឃោរឃៅ", emoji: "", Audio: "" },
-                        { word: "សាលាឃុំ", emoji: "", Audio: "" }                        
-                         ]
-                  },
-                  {
-                    name: "6 ព្យញ្ជនៈ ជឈញ ផ្សំស្រៈ",
-                    words: [
-                        { word: "ញោះ", emoji: "", Audio: "" },
-                        { word: "ជឿ", emoji: "", Audio: "" },
-                        { word: "ឈរ", emoji: "", Audio: "" },
-                        { word: "ញាំ", emoji: "", Audio: "" },
-                        { word: "ឈឺ", emoji: "", Audio: "" },
-                        { word: "បូជា", emoji: "", Audio: "" },
-                        { word: "ញញួរ", emoji: "", Audio: "" },
-                        { word: "ជំងឺ", emoji: "", Audio: "" },
-                        { word: "ជីតា", emoji: "", Audio: "" },
-                        { word: "ឈូឆរ", emoji: "", Audio: "" },
-                        { word: "គោញី", emoji: "", Audio: "" },
-                        { word: "ឈើគគីរ", emoji: "", Audio: "" }
-                         ]
-                  },
-                ]
-            },
-            {
-                id: "lesson2",
-                title: "មេរៀនទី២: ប្រកប",
-                category: [
-                    {
-                        name: "១៦-ប្រកបនឹង​ ក ក់",
-                        words: [
-                            { word: "ចចក", emoji: "", Audio: "audio/chchork.m4a" }, // ឧទាហរណ៍ពាក្យបន្ថែម
-                            { word: "អំបុក", emoji: "", Audio: "audio/ambok.m4a" },
-                            { word: "បំបែក", emoji: "", Audio: "audio/pempek.m4a" },
-                            { word: "ចំណែក", emoji: "", Audio: "audio/chamnaek.m4a" },
-                            { word: "ដំណេក", emoji: "", Audio: "audio/damnek.m4a" },
-                            { word: "ចេកទុំ", emoji: "", Audio: "audio/chekthom.m4a" },
-                            { word: "ពពក", emoji: "", Audio: "audio/popok.m4a" },
-                            { word: "លលក", emoji: "", Audio: "audio/lelk.m4a" },
-                            { word: "ទឹករាក់", emoji: "", Audio: "audio/tekrak.m4a" },
-                            { word: "ដីភក់", emoji: "", Audio: "audio/diiphok.m4a" },
-                            { word: "វីវក់", emoji: "", Audio: "audio/wivok.m4a" },
-                            { word: "ឡិកឡក់", emoji: "", Audio: "audio/liklok.m4a" }
-                        ]
-                    },
-                    {
-                        name: "១៧-ប្រកបនឹង ង ង់",
-                        words: [
-                            { word: "កង់", emoji: "", Audio: "audio/p_3_2/kang.m4a" },
-                            { word: "ប៉ើង", emoji: "", Audio: "audio/p_3_2/peeng.m4a" },
-                            { word: "រឹងប៉ឹង", emoji: "", Audio: "audio/p_3_2/riengpeeng.m4a" },
-                            { word: "ដំណឹង", emoji: "", Audio: "audio/p_3_2/damneang.m4a" },
-                            { word: "តឹងរឹង", emoji: "", Audio: "audio/p_3_2/tengreng.m4a" }, 
-                            { word: "រាំវង់", emoji: "", Audio: "audio/p_3_2/ramveang.m4a" },
-                            { word: "ដងទង់", emoji: "", Audio: "audio/p_3_2/dangthang.m4a" },
-                            { word: "បំណង", emoji: "", Audio: "audio/p_3_2/bemng.m4a" },
-                            { word: "រនាំង", emoji: "", Audio: "audio/p_3_2/ramneang.m4a" },
-                            { word: "សំណង់", emoji: "", Audio: "audio/p_3_2/samng.m4a" },
-                            { word: "សំណាង", emoji: "", Audio: "audio/p_3_2/samnang.m4a" },
-                            { word: "ធាងដូង", emoji: "", Audio: "audio/p_3_2/thangdung.m4a" }
-                    ]  
-                    },
-                    {
-                        name: "១៨-ប្រកបនឹង ច ច់",
-                        words: [
-                            { word: "កាច់", emoji: "", Audio: "audio/p_3_3/1.m4a" }, // អ្នកអាចបន្ថែមពាក្យថ្មីនៅទីនេះ
-                            { word: "សើច", emoji: "", Audio: "audio/p_3_3/2.m4a" },
-                            { word: "បាចសាច", emoji: "", Audio: "audio/p_3_3/3.m4a" },
-                            { word: "រនោច", emoji: "", Audio: "audio/p_3_3/4.m4a" },
-                            { word: "តូចតាច", emoji: "", Audio: "audio/p_3_3/5.m4a" },
-                            { word: "លិចលង់", emoji: "", Audio: "audio/p_3_3/6.m4a" },
-                            { word: "ចាំបាច់", emoji: "", Audio: "audio/p_3_3/7.m4a" },
-                            { word: "សំពោច", emoji: "", Audio: "audio/p_3_3/8.m4a" },
-                            { word: "សាច់គោ", emoji: "", Audio: "audio/p_3_3/9.m4a" },
-                            { word: "រំលេច", emoji: "", Audio: "audio/p_3_3/10.m4a" },
-                            { word: "សំណើច", emoji: "", Audio: "audio/p_3_3/11.m4a" },
-                            { word: "ប៉ប៉ាច់ប៉ប៉ោច", emoji: "", Audio: "audio/p_3_3/12.m4a" }
-                    ]
-                    },
-                    {
-                        name: "១៩-ប្រកបនឹង ញ ញ់",
-                        words: [
-                            {word: "ឃើញ", emoji: "", Audio: "audio/p_3_4/1.m4a"},
-                            {word: "ជំនាញ", emoji: "", Audio: "audio/p_3_4/2.m4a"},
-                            {word: "កំណាញ់", emoji: "", Audio: "audio/p_3_4/3.m4a"},
-                            {word: "ទំនិញ", emoji: "", Audio: "audio/p_3_4/4.m4a"},
-                            {word: "ចុះចាញ់", emoji: "", Audio: "audio/p_3_4/5.m4a"},
-                            {word: "ពេញលេញ", emoji: "", Audio: "audio/p_3_4/6.m4a"},
-                            {word: "សំណាញ់", emoji: "", Audio: "audio/p_3_4/7.m4a"},
-                            {word: "បំពេញ", emoji: "", Audio: "audio/p_3_4/8.m4a"},
-                            {word: "ចំណេញ", emoji: "", Audio: "audio/p_3_4/9.m4a"},
-                            {word: "បរបាញ់", emoji: "", Audio: "audio/p_3_4/10.m4a"},
-                            {word: "ជំនួញ", emoji: "", Audio: "audio/p_3_4/11.m4a"},
-                            {word: "រួញរា", emoji: "", Audio: "audio/p_3_4/12.m4a"}
-                        ]
-                    }
-                ]
-            }
-        ];
+        let lessonData = [];
+        let activeLessonId = null;
 
         const tabsContainer = document.getElementById('tabs-container');
         const contentContainer = document.getElementById('content-container');
-let currentAudio = null;
-const audioCache = new Map();
+        let currentAudio = null;
+        const audioCache = new Map();
 
-function getCachedAudio(src) {
-    if (!audioCache.has(src)) {
-        const audio = new Audio(src);
-        audio.preload = "auto";
-        audio.addEventListener("error", () => {
-            console.error("Audio file not found / failed to load:", src);
-        }, { once: true });
-        audioCache.set(src, audio);
-    }
-    return audioCache.get(src);
-}
+        function stopCurrentAudio() {
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+            }
+        }
 
-function playSound(src) {
-    if (!src) return;
+        function getCachedAudio(src) {
+            if (!audioCache.has(src)) {
+                const audio = new Audio(src);
+                audio.preload = "auto";
+                audio.addEventListener("error", () => {
+                    console.error("Audio file not found / failed to load:", src);
+                }, { once: true });
+                audioCache.set(src, audio);
+            }
+            return audioCache.get(src);
+        }
 
-    if (currentAudio) {
-        currentAudio.pause();
-        currentAudio.currentTime = 0;
-    }
+        function playSound(src) {
+            if (!src) return;
+            stopCurrentAudio();
 
-    const audio = getCachedAudio(src);
-    currentAudio = audio;
-    audio.currentTime = 0;
+            const audio = getCachedAudio(src);
+            currentAudio = audio;
+            audio.currentTime = 0;
 
-    audio.play().catch(error => {
-        console.error("Playback blocked or failed:", src, error);
-    });
-}
-
-
-
-        // សម្រាប់បង្ហាញមាតិកាស្របតាម ID របស់មេរៀន
-        function renderLesson(lessonId) {
-    contentContainer.innerHTML = '';
-
-    const selectedLesson = lessonData.find(l => l.id === lessonId);
-    if (!selectedLesson) return;
-
-    selectedLesson.category.forEach((cat, index) => {
-        const section = document.createElement('div');
-        section.className = "mb-6";
-
-        const gridId = `grid-${selectedLesson.id}-${index}`;
-        const arrowId = `arrow-${selectedLesson.id}-${index}`;
-
-        // ឧទាហរណ៍៖ បើកតែ category ដំបូងស្រាប់ (បើចង់បិទទាំងអស់ ដូរជា false)
-        const isOpenByDefault = index === 0;
-
-        section.innerHTML = `
-            <div class="mb-4 text-center sm:text-left">
-                <button
-                    type="button"
-                    aria-expanded="${isOpenByDefault}"
-                    aria-controls="${gridId}"
-                    class="toggle-category inline-flex items-center gap-3 text-xl font-bold text-amber-800 bg-amber-200 hover:bg-amber-300 py-2 px-4 rounded-xl shadow-sm transition cursor-pointer select-none"
-                >
-                    <span>${cat.name}</span>
-                    <span id="${arrowId}" class="text-sm transition-transform duration-200 ${isOpenByDefault ? 'rotate-180' : ''}">▼</span>
-                </button>
-            </div>
-            <div
-                id="${gridId}"
-                class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 ${isOpenByDefault ? '' : 'hidden'}"
-            ></div>
-        `;
-
-        contentContainer.appendChild(section);
-
-        const toggleBtn = section.querySelector('.toggle-category');
-        const gridContainer = document.getElementById(gridId);
-        const arrowEl = document.getElementById(arrowId);
-
-        toggleBtn.addEventListener('click', () => {
-            const isHidden = gridContainer.classList.toggle('hidden');
-            const expanded = !isHidden;
-            toggleBtn.setAttribute('aria-expanded', String(expanded));
-            arrowEl.classList.toggle('rotate-180', expanded);
-            if (blendWrapper) blendWrapper.classList.toggle('hidden', isHidden);
-
-        });
-// --- ត្រង់ line 234 ---
-let blendWrapper = null;
-
-if (Array.isArray(cat.blends) && cat.blends.length > 0) {
-    blendWrapper = document.createElement('div');
-    blendWrapper.className = `flex flex-wrap gap-6 mb-6 justify-center sm:justify-start ${isOpenByDefault ? '' : 'hidden'}`;
-
-    blendWrapper.innerHTML = cat.blends.map((b, idx) => `
-        <div class="inline-grid grid-cols-2 grid-rows-2 bg-white rounded-lg shadow-sm select-none">
-            <div></div>
-            <button
-                type="button"
-                data-blend-index="${idx}"
-                data-audio-key="vowelAudio"
-                class="blend-part relative w-24 h-16 border-2 border-slate-700 hover:bg-red-50 active:scale-95 transition flex items-center justify-center text-3xl font-bold text-red-600 rounded-tr-lg ${b.vowelAudio ? 'cursor-pointer' : 'cursor-default opacity-85'}"
-            >
-                <span>◌${b.vowel}</span>
-                <span class="absolute top-1 right-2 text-xs text-slate-500">២</span>
-            </button>
-            <button
-                type="button"
-                data-blend-index="${idx}"
-                data-audio-key="consonantAudio"
-                class="blend-part relative w-24 h-16 border-2 border-slate-700 hover:bg-blue-50 active:scale-95 transition flex items-center justify-center text-3xl font-bold text-blue-600 rounded-bl-lg ${b.consonantAudio ? 'cursor-pointer' : 'cursor-default opacity-85'}"
-            >
-                <span>${b.consonant}</span>
-                <span class="absolute top-1 right-2 text-xs text-slate-500">១</span>
-            </button>
-            <button
-                type="button"
-                data-blend-index="${idx}"
-                data-audio-key="Audio"
-                class="blend-part relative w-24 h-16 border-2 border-l-0 border-t-0 border-slate-700 bg-amber-50 hover:bg-amber-100 active:scale-95 transition flex items-center justify-center text-3xl font-bold text-emerald-700 rounded-br-lg ${b.Audio ? 'cursor-pointer' : 'cursor-default opacity-85'}"
-            >
-                <span>${b.result}</span>
-                <span class="absolute top-1 right-2 text-xs text-slate-500">៣</span>
-            </button>
-        </div>
-    `).join('');
-
-    section.insertBefore(blendWrapper, gridContainer);
-
-    blendWrapper.querySelectorAll('.blend-part').forEach((btn) => {
-        const idx = Number(btn.dataset.blendIndex);
-        const key = btn.dataset.audioKey;
-        const blendItem = cat.blends[idx];
-
-        btn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            const audioSrc = blendItem?.[key];
-            if (!audioSrc) return;
-
-            btn.classList.add('ring-2', 'ring-emerald-400');
-            setTimeout(() => btn.classList.remove('ring-2', 'ring-emerald-400'), 250);
-
-            playSound(audioSrc);
-        });
-    });
-}
-
-
-        cat.words.forEach((item) => {
-            const card = document.createElement('div');
-            card.className = "bg-white border-4 border-emerald-300 rounded-3xl p-5 flex flex-col items-center justify-between shadow-md hover:shadow-xl hover:border-emerald-400 transition-all transform hover:-translate-y-1 active:scale-95 cursor-pointer";
-
-            card.innerHTML = `
-                <div class="text-7xl my-2 selection:bg-transparent">${item.emoji}</div>
-                <h3 class="text-5xl font-bold text-slate-700 tracking-wide my-2">${item.word}</h3>
-                <button type="button" class="mt-2 bg-emerald-400 text-white rounded-full p-2 border-2 border-white shadow-sm flex items-center justify-center w-11 h-11 pointer-events-none">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-                        <path fill-rule="evenodd" d="M9.383 3.076A1 1 0 0110 4v12a1 1 0 01-1.707.707L4.586 13H3a1 1 0 01-1-1V8a1 1 0 011-1h1.586l3.657-3.657a1 1 0 011.14-.267zM15.707 5.293a1 1 0 010 1.414 4 4 0 000 5.657 1 1 0 01-1.414-1.414 2 2 0 000-2.829 1 1 0 011.414-1.414z" clip-rule="evenodd" />
-                    </svg>
-                </button>
-            `;
-
-            card.addEventListener('click', () => {
-                playSound(item.Audio);
-                
+            audio.play().catch(error => {
+                console.error("Playback blocked or failed:", src, error);
             });
+        }
+function groupLessonsById(items) {
+    const map = new Map();
 
-            gridContainer.appendChild(card);
-        });
-    });
+    for (const item of items) {
+        if (!item) continue;
+
+        const groupId = item.groupId || item.id;
+        const groupTitle = item.groupTitle || item.title;
+
+        if (!map.has(groupId)) {
+            map.set(groupId, {
+                id: groupId,
+                title: groupTitle,
+                category: [],
+                _errors: []
+            });
+        }
+
+        const group = map.get(groupId);
+        if (item._error) {
+            group._errors.push(item._error);
+        } else if (Array.isArray(item.category)) {
+            group.category.push(...item.category);
+        }
+    }
+
+    return Array.from(map.values()).map(g => ({
+        id: g.id,
+        title: g.title,
+        category: g.category,
+        _error: g.category.length === 0 && g._errors.length > 0 ? g._errors.join('\n') : ''
+    }));
 }
 
+        function normalizeLesson(raw, fallbackMeta) {
+            if (!raw || typeof raw !== 'object') return null;
 
-        // បង្កើតប៊ូតុង Tabs ស្វ័យប្រវត្តិ
+            const categories = Array.isArray(raw.category) ? raw.category : [];
+            const safeCategories = categories.map((cat, i) => ({
+                name: typeof cat?.name === 'string' && cat.name.trim() ? cat.name : `ផ្នែកទី ${i + 1}`,
+                blends: Array.isArray(cat?.blends) ? cat.blends.filter(b => b && b.result) : [],
+                words: Array.isArray(cat?.words) ? cat.words.filter(w => w && w.word) : []
+            }));
+
+            return {
+                id: raw.id || fallbackMeta.id,
+                title: raw.title || fallbackMeta.title,
+                category: safeCategories
+            };
+        }
+
+        async function loadLessons() {
+            tabsContainer.innerHTML = '<p class="text-amber-700 font-semibold">កំពុងផ្ទុកមេរៀន...</p>';
+
+            try {
+                const res = await fetch('./data/manifest.json', { cache: 'no-store' });
+                if (!res.ok) throw new Error(`Manifest HTTP ${res.status}`);
+                const manifest = await res.json();
+                const metaList = Array.isArray(manifest.lessons) ? manifest.lessons : [];
+
+                const results = await Promise.allSettled(
+                    metaList.map(async (meta) => {
+                        const r = await fetch(`./${meta.file}`, { cache: 'no-store' });
+                        if (!r.ok) throw new Error(`Failed ${meta.file} (${r.status})`);
+                        const json = await r.json();
+                        const normalized = normalizeLesson(json, meta);
+                        if (!normalized) throw new Error(`Invalid format in ${meta.file}`);
+                        return { ok: true, data: normalized, meta };
+                    })
+                );
+
+                const rawItems = results.map((item, idx) => {
+            const meta = metaList[idx];
+            if (item.status === 'fulfilled') {
+                return {
+                    ...item.value.data,
+                    groupId: meta.groupId || meta.id,
+                    groupTitle: meta.groupTitle || item.value.data.title
+                };
+            }
+
+            console.error(item.reason);
+            return {
+                id: meta.id,
+                groupId: meta.groupId || meta.id,
+                title: meta.title,
+                groupTitle: meta.groupTitle || meta.title,
+                _error: `មិនអាចផ្ទុក ${meta.file} បានទេ។ សូមពិនិត្យទម្រង់ JSON ឬ path លើ Vercel។`,
+                category: []
+            };
+        });
+
+        lessonData = groupLessonsById(rawItems);
+
+
+                if (lessonData.length === 0) {
+                    contentContainer.innerHTML = '<div class="bg-white p-6 rounded-2xl border-2 border-amber-200 text-center text-slate-700">មិនទាន់មានមេរៀនក្នុង manifest.json ទេ។</div>';
+                    tabsContainer.innerHTML = '';
+                    return;
+                }
+
+                activeLessonId = lessonData[0].id;
+                renderTabs();
+                renderLesson(activeLessonId);
+            } catch (err) {
+                console.error(err);
+                tabsContainer.innerHTML = '';
+                contentContainer.innerHTML = `
+                    <div class="bg-red-50 border-2 border-red-200 text-red-800 p-6 rounded-2xl">
+                        <p class="font-bold mb-1">មិនអាចផ្ទុកបញ្ជីមេរៀនបានទេ</p>
+                        <p class="text-sm">សូមពិនិត្យថា <code>data/manifest.json</code> ត្រូវបាន Deploy ឡើង Vercel រួចហើយ។</p>
+                    </div>
+                `;
+            }
+        }
+
+        function renderLesson(lessonId) {
+            contentContainer.innerHTML = '';
+
+            const selectedLesson = lessonData.find(l => l.id === lessonId);
+            if (!selectedLesson) return;
+
+            if (selectedLesson._error) {
+                contentContainer.innerHTML = `
+                    <div class="bg-amber-50 border-2 border-amber-300 text-amber-900 p-6 rounded-2xl text-center">
+                        <p class="font-bold text-lg mb-1">${selectedLesson.title}</p>
+                        <p>${selectedLesson._error}</p>
+                    </div>
+                `;
+                return;
+            }
+
+            selectedLesson.category.forEach((cat, index) => {
+                const section = document.createElement('div');
+                section.className = "mb-6";
+
+                const gridId = `grid-${selectedLesson.id}-${index}`;
+                const arrowId = `arrow-${selectedLesson.id}-${index}`;
+                const isOpenByDefault = index === 0;
+
+                section.innerHTML = `
+                    <div class="mb-4 text-center sm:text-left">
+                        <button
+                            type="button"
+                            aria-expanded="${isOpenByDefault}"
+                            aria-controls="${gridId}"
+                            class="toggle-category inline-flex items-center gap-3 text-xl font-bold text-amber-800 bg-amber-200 hover:bg-amber-300 py-2 px-4 rounded-xl shadow-sm transition cursor-pointer select-none"
+                        >
+                            <span>${cat.name}</span>
+                            <span id="${arrowId}" class="text-sm transition-transform duration-200 ${isOpenByDefault ? 'rotate-180' : ''}">▼</span>
+                        </button>
+                    </div>
+                    <div
+                        id="${gridId}"
+                        class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 ${isOpenByDefault ? '' : 'hidden'}"
+                    ></div>
+                `;
+
+                contentContainer.appendChild(section);
+
+                const toggleBtn = section.querySelector('.toggle-category');
+                const gridContainer = document.getElementById(gridId);
+                const arrowEl = document.getElementById(arrowId);
+
+                let blendWrapper = null;
+
+                toggleBtn.addEventListener('click', () => {
+                    const isHidden = gridContainer.classList.toggle('hidden');
+                    const expanded = !isHidden;
+                    toggleBtn.setAttribute('aria-expanded', String(expanded));
+                    arrowEl.classList.toggle('rotate-180', expanded);
+                    if (blendWrapper) blendWrapper.classList.toggle('hidden', isHidden);
+                });
+
+                if (Array.isArray(cat.blends) && cat.blends.length > 0) {
+                    blendWrapper = document.createElement('div');
+                    blendWrapper.className = `flex flex-wrap gap-6 mb-6 justify-center sm:justify-start ${isOpenByDefault ? '' : 'hidden'}`;
+
+                    blendWrapper.innerHTML = cat.blends.map((b, idx) => `
+                        <div class="inline-grid grid-cols-2 grid-rows-2 bg-white rounded-lg shadow-sm select-none">
+                            <div></div>
+                            <button
+                                type="button"
+                                data-blend-index="${idx}"
+                                data-audio-key="vowelAudio"
+                                class="blend-part relative w-24 h-16 border-2 border-slate-700 hover:bg-red-50 active:scale-95 transition flex items-center justify-center text-3xl font-bold text-red-600 rounded-tr-lg ${b.vowelAudio ? 'cursor-pointer' : 'cursor-default opacity-85'}"
+                            >
+                                <span>◌${b.vowel}</span>
+                                <span class="absolute top-1 right-2 text-xs text-slate-500">២</span>
+                            </button>
+                            <button
+                                type="button"
+                                data-blend-index="${idx}"
+                                data-audio-key="consonantAudio"
+                                class="blend-part relative w-24 h-16 border-2 border-slate-700 hover:bg-blue-50 active:scale-95 transition flex items-center justify-center text-3xl font-bold text-blue-600 rounded-bl-lg ${b.consonantAudio ? 'cursor-pointer' : 'cursor-default opacity-85'}"
+                            >
+                                <span>${b.consonant}</span>
+                                <span class="absolute top-1 right-2 text-xs text-slate-500">១</span>
+                            </button>
+                            <button
+                                type="button"
+                                data-blend-index="${idx}"
+                                data-audio-key="Audio"
+                                class="blend-part relative w-24 h-16 border-2 border-l-0 border-t-0 border-slate-700 bg-amber-50 hover:bg-amber-100 active:scale-95 transition flex items-center justify-center text-3xl font-bold text-emerald-700 rounded-br-lg ${b.Audio ? 'cursor-pointer' : 'cursor-default opacity-85'}"
+                            >
+                                <span>${b.result}</span>
+                                <span class="absolute top-1 right-2 text-xs text-slate-500">៣</span>
+                            </button>
+                        </div>
+                    `).join('');
+
+                    section.insertBefore(blendWrapper, gridContainer);
+
+                    blendWrapper.querySelectorAll('.blend-part').forEach((btn) => {
+                        const idx = Number(btn.dataset.blendIndex);
+                        const key = btn.dataset.audioKey;
+                        const blendItem = cat.blends[idx];
+
+                        btn.addEventListener('click', (e) => {
+                            e.stopPropagation();
+                            const audioSrc = blendItem?.[key];
+                            if (!audioSrc) return;
+
+                            btn.classList.add('ring-2', 'ring-emerald-400');
+                            setTimeout(() => btn.classList.remove('ring-2', 'ring-emerald-400'), 250);
+
+                            playSound(audioSrc);
+                        });
+                    });
+                }
+
+                cat.words.forEach((item) => {
+                    const card = document.createElement('div');
+                    const hasAudio = Boolean(item.Audio);
+
+                    card.className = `bg-white border-4 border-emerald-300 rounded-3xl p-5 flex flex-col items-center justify-between shadow-md transition-all transform ${
+                        hasAudio
+                            ? 'hover:shadow-xl hover:border-emerald-400 hover:-translate-y-1 active:scale-95 cursor-pointer'
+                            : 'opacity-85 cursor-default'
+                    }`;
+
+                    card.innerHTML = `
+                        ${item.emoji ? `<div class="text-7xl my-2 selection:bg-transparent">${item.emoji}</div>` : ''}
+                        <h3 class="text-5xl font-bold text-slate-700 tracking-wide my-2">${item.word}</h3>
+                        <button type="button" class="mt-2 ${hasAudio ? 'bg-emerald-400' : 'bg-slate-300'} text-white rounded-full p-2 border-2 border-white shadow-sm flex items-center justify-center w-11 h-11 pointer-events-none">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M9.383 3.076A1 1 0 0110 4v12a1 1 0 01-1.707.707L4.586 13H3a1 1 0 01-1-1V8a1 1 0 011-1h1.586l3.657-3.657a1 1 0 011.14-.267zM15.707 5.293a1 1 0 010 1.414 4 4 0 000 5.657 1 1 0 01-1.414-1.414 2 2 0 000-2.829 1 1 0 011.414-1.414z" clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                    `;
+
+                    card.addEventListener('click', () => {
+                        if (!item.Audio) return;
+                        playSound(item.Audio);
+                    });
+
+                    gridContainer.appendChild(card);
+                });
+            });
+        }
+
         function renderTabs() {
             tabsContainer.innerHTML = '';
             lessonData.forEach((lesson, index) => {
+                const isActive = lesson.id === activeLessonId || (!activeLessonId && index === 0);
                 const tabButton = document.createElement('button');
-                tabButton.className = `py-3 px-6 rounded-2xl font-bold text-lg shadow-md transition-all ${
-                    index === 0 
-                        ? 'bg-amber-500 text-white shadow-amber-200' 
+                tabButton.type = 'button';
+                tabButton.setAttribute('aria-selected', String(isActive));
+                tabButton.className = `py-3 px-6 rounded-2xl font-bold text-lg shadow-md transition-all cursor-pointer ${
+                    isActive
+                        ? 'bg-amber-500 text-white shadow-amber-200'
                         : 'bg-white text-slate-700 hover:bg-amber-100 border-2 border-amber-200'
                 }`;
                 tabButton.innerText = lesson.title;
 
                 tabButton.addEventListener('click', () => {
-                    // ផ្លាស់ប្តូរពណ៌ប៊ូតុងដែលបានជ្រើសរើស
-                    document.querySelectorAll('#tabs-container button').forEach(btn => {
-                        btn.className = 'py-3 px-6 rounded-2xl font-bold text-lg shadow-md transition-all bg-white text-slate-700 hover:bg-amber-100 border-2 border-amber-200';
-                    });
-                    tabButton.className = 'py-3 px-6 rounded-2xl font-bold text-lg shadow-md transition-all bg-amber-500 text-white shadow-amber-200';
+                    stopCurrentAudio();
+                    activeLessonId = lesson.id;
 
-                    // បង្ហាញមាតិកាតមេរៀននោះ
+                    document.querySelectorAll('#tabs-container button').forEach(btn => {
+                        btn.setAttribute('aria-selected', 'false');
+                        btn.className = 'py-3 px-6 rounded-2xl font-bold text-lg shadow-md transition-all cursor-pointer bg-white text-slate-700 hover:bg-amber-100 border-2 border-amber-200';
+                    });
+                    tabButton.setAttribute('aria-selected', 'true');
+                    tabButton.className = 'py-3 px-6 rounded-2xl font-bold text-lg shadow-md transition-all cursor-pointer bg-amber-500 text-white shadow-amber-200';
+
                     renderLesson(lesson.id);
                 });
 
@@ -555,9 +379,7 @@ if (Array.isArray(cat.blends) && cat.blends.length > 0) {
             });
         }
 
-        // ចាប់ផ្តើមដំណើរការដំបូងដោយបង្ហាញមេរៀនទី១
-        renderTabs();
-        renderLesson(lessonData[0].id);
+      loadLessons();
     </script>
 </body>
 </html>

@@ -1,0 +1,23 @@
+{
+    "id": "lesson2",
+    "title": "មេរៀនទី២: ប្រកប",
+    "category": [
+        {
+            "name": "១៨-ប្រកបនឹង ច ច់",
+            "words": [
+                { "word": "កាច់", "emoji": "", "Audio": "audio/p_3_3/1.m4a" },
+                { "word": "សើច", "emoji": "", "Audio": "audio/p_3_3/2.m4a" },
+                { "word": "បាចសាច", "emoji": "", "Audio": "audio/p_3_3/3.m4a" },
+                { "word": "រនោច", "emoji": "", "Audio": "audio/p_3_3/4.m4a" },
+                { "word": "តូចតាច", "emoji": "", "Audio": "audio/p_3_3/5.m4a" },
+                { "word": "លិចលង់", "emoji": "", "Audio": "audio/p_3_3/6.m4a" },
+                { "word": "ចាំបាច់", "emoji": "", "Audio": "audio/p_3_3/7.m4a" },
+                { "word": "សំពោច", "emoji": "", "Audio": "audio/p_3_3/8.m4a" },
+                { "word": "សាច់គោ", "emoji": "", "Audio": "audio/p_3_3/9.m4a" },
+                { "word": "រំលេច", "emoji": "", "Audio": "audio/p_3_3/10.m4a" },
+                { "word": "សំណើច", "emoji": "", "Audio": "audio/p_3_3/11.m4a" },
+                { "word": "ប៉ប៉ាច់ប៉ប៉ោច", "emoji": "", "Audio": "audio/p_3_3/12.m4a" }
+            ]
+        }
+    ]
+}

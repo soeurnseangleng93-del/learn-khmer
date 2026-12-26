@@ -1,0 +1,23 @@
+{
+    "id": "lesson2",
+    "title": "មេរៀនទី២: ប្រកប",
+    "category": [
+            {
+                        "name": "១៧-ប្រកបនឹង ង ង់",
+                        "words": [
+                            { "word": "កង់", "emoji": "", "Audio": "audio/p_3_2/kang.m4a" },
+                            { "word": "ប៉ើង", "emoji": "", "Audio": "audio/p_3_2/peeng.m4a" },
+                            { "word": "រឹងប៉ឹង", "emoji": "", "Audio": "audio/p_3_2/riengpeeng.m4a" },
+                            { "word": "ដំណឹង", "emoji": "", "Audio": "audio/p_3_2/damneang.m4a" },
+                            { "word": "តឹងរឹង", "emoji": "", "Audio": "audio/p_3_2/tengreng.m4a" }, 
+                            { "word": "រាំវង់", "emoji": "", "Audio": "audio/p_3_2/ramveang.m4a" },
+                            { "word": "ដងទង់", "emoji": "", "Audio": "audio/p_3_2/dangthang.m4a" },
+                            { "word": "បំណង", "emoji": "", "Audio": "audio/p_3_2/bemng.m4a" },
+                            { "word": "រនាំង", "emoji": "", "Audio": "audio/p_3_2/ramneang.m4a" },
+                            { "word": "សំណង់", "emoji": "", "Audio": "audio/p_3_2/samng.m4a" },
+                            { "word": "សំណាង", "emoji": "", "Audio": "audio/p_3_2/samnang.m4a" },
+                            { "word": "ធាងដូង", "emoji": "", "Audio": "audio/p_3_2/thangdung.m4a" }
+                    ]  
+            }
+    ]       
+}

@@ -1,0 +1,23 @@
+{
+    "id": "lesson1",
+    "title": "មេរៀនទី១: ព្យញ្ជនៈផ្សំស្រៈ",
+    "category": [
+                    {
+                    "name": "5 ព្យញ្ជនៈ គឃង ផ្សំស្រៈ",
+                    "words": [
+                        { "word": "គឃៀរ", "emoji": "", "Audio": "" },
+                        { "word": "ងីងើ", "emoji": "", "Audio": "" },
+                        { "word": "សាគរ", "emoji": "", "Audio": "" },
+                        { "word": "គគីរ", "emoji": "", "Audio": "" },
+                        { "word": "ការងារ", "emoji": "", "Audio": "" },
+                        { "word": "គឃារ", "emoji": "", "Audio": "" },
+                        { "word": "ដំបៅងា", "emoji": "", "Audio": "" },
+                        { "word": "សាគូ", "emoji": "", "Audio": "" },
+                        { "word": "ចៅងី", "emoji": "", "Audio": "" },
+                        { "word": "គោបា", "emoji": "", "Audio": "" },
+                        { "word": "ឃោរឃៅ", "emoji": "", "Audio": "" },
+                        { "word": "សាលាឃុំ", "emoji": "", "Audio": "" }                        
+                         ]
+                  } 
+                ]      
+}

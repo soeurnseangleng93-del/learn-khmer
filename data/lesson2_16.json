@@ -1,0 +1,23 @@
+{
+    "id": "lesson2",
+    "title": "មេរៀនទី២: ប្រកប",
+    "category": [
+     {
+                     "name": "១៦-ប្រកបនឹង​ ក ក់",
+                     "words": [
+                            { "word": "ចចក", "emoji": "", "Audio": "audio/chchork.m4a" },
+                            { "word": "អំបុក", "emoji": "", "Audio": "audio/ambok.m4a" },
+                            { "word": "បំបែក", "emoji": "", "Audio": "audio/pempek.m4a" },
+                            { "word": "ចំណែក", "emoji": "", "Audio": "audio/chamnaek.m4a" },
+                            { "word": "ដំណេក", "emoji": "", "Audio": "audio/damnek.m4a" },
+                            { "word": "ចេកទុំ", "emoji": "", "Audio": "audio/chekthom.m4a" },
+                            { "word": "ពពក", "emoji": "", "Audio": "audio/popok.m4a" },
+                            { "word": "លលក", "emoji": "", "Audio": "audio/lelk.m4a" },
+                            { "word": "ទឹករាក់", "emoji": "", "Audio": "audio/tekrak.m4a" },
+                            { "word": "ដីភក់", "emoji": "", "Audio": "audio/diiphok.m4a" },
+                            { "word": "វីវក់", "emoji": "", "Audio": "audio/wivok.m4a" },
+                            { "word": "ឡិកឡក់", "emoji": "", "Audio": "audio/liklok.m4a" }
+                        ]
+      }
+    ]
+}

@@ -1,0 +1,57 @@
+{
+        "id": "lesson1",
+                "title": "មេរៀនទី១: ព្យញ្ជនៈផ្សំស្រៈ",
+                "category": [
+                        {
+                        "name": "3-ព្យញ្ជនៈ ថ ផ ស ប ផ្សំស្រៈ",
+                         "blends": [
+                            {
+                                "consonant": "ថ", "consonantAudio": "audio/b_1_1/thh1.m4a", "vowel": "ូ", "vowelAudio": "audio/b_1_1/ou1.m4a",
+                                "result": "ថូ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ប", "consonantAudio": "audio/b_1_1/b1.m4a", "vowel": "ា", "vowelAudio": "audio/b_1_1/a1.m4a",
+                                "result": "បា", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ផ", "consonantAudio": "audio/b_1_1/ph1.m4a", "vowel": "ាំ", "vowelAudio": "audio/b_1_1/oam1.m4a",
+                                "result": "ផាំ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ស", "consonantAudio": "audio/b_1_1/s.m4a", "vowel": "ៀ", "vowelAudio": "audio/b_1_1/ear1.m4a",
+                                "result": "សៀ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ផ", "consonantAudio": "audio/b_1_1/ph1.m4a", "vowel": "ឹ", "vowelAudio": "audio/b_1_1/eo1.m4a",
+                                "result": "ផឹ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ស", "consonantAudio": "audio/b_1_1/s.m4a", "vowel": "ើ", "vowelAudio": "audio/b_1_1/aoe1.m4a",
+                                "result": "សើ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ប", "consonantAudio": "audio/b_1_1/b1.m4a", "vowel": "ើ", "vowelAudio": "audio/b_1_1/aoe1.m4a",
+                                "result": "បើ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ថ", "consonantAudio": "audio/b_1_1/thh1.m4a", "vowel": "ោ", "vowelAudio": "audio/b_1_1/our1.m4a",
+                                "result": "ថោ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ស", "consonantAudio": "audio/b_1_1/s.m4a", "vowel": "ឺ", "vowelAudio": "audio/b_1_1/eu1.m4a",
+                                "result": "សឺ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ផ", "consonantAudio": "audio/b_1_1/ph1.m4a", "vowel": "ៅ", "vowelAudio":"audio/b_1_1/ao1.m4a",
+                               "result":"ផៅ","Audio":"audio/b_1_1/.m4a"},
+                            {   "consonant": "ថ", "consonantAudio":"audio/b_1_1/thh1.m4a","vowel":"ឿ","vowelAudio":"audio/b_1_1/oeu1.m4a",
+                               "result":"ថឿ","Audio":"audio/b_1_1/.m4a"},
+                            {   "consonant": "ប", "consonantAudio":"audio/b_1_1/b1.m4a","vowel":"ោ","vowelAudio":"audio/b_1_1/our1.m4a",
+                               "result":"បោ","Audio":"audio/b_1_1/.m4a"},
+                            {   "consonant": "ថ", "consonantAudio": "audio/b_1_1/thh1.m4a", "vowel": "ោះ", "vowelAudio": "audio/b_1_1/uoh1.m4a",
+                                "result": "ថោះ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ស", "consonantAudio": "audio/b_1_1/s.m4a", "vowel": "ួ", "vowelAudio": "audio/b_1_1/uo1.m4a",
+                                "result": "សួ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ប", "consonantAudio": "audio/b_1_1/b1.m4a", "vowel": "ៃ", "vowelAudio": "audio/b_1_1/ai1.m4a",
+                                "result": "បៃ", "Audio": "audio/b_1_1/.m4a"},
+                            {   "consonant": "ផ", "consonantAudio":"audio/b_1_1/ph1.m4a","vowel":"ះ","vowelAudio":"audio/b_1_1/ah1.m4a",
+                               "result":"ផះ","Audio":"audio/b_1_1/.m4a"}
+                            ],
+                        "words": [
+                            { "word": "បី", "emoji": "", "Audio": "audio/P_1_3/1.m4a" }, 
+                            { "word": "ផេះ", "emoji": "", "Audio": "audio/P_1_3/2.m4a" },
+                            { "word": "ដំបែ", "emoji": "", "Audio": "audio/P_1_3/3.m4a" },
+                            { "word": "សរសើរ", "emoji": "", "Audio": "audio/P_1_3/4.m4a" },
+                            { "word": "ដំបៅ", "emoji": "", "Audio": "audio/P_1_3/5.m4a" },
+                            { "word": "សំណួរ", "emoji": "", "Audio": "audio/P_1_3/6.m4a" },
+                            { "word": "សំបោរ", "emoji": "", "Audio": "audio/P_1_3/7.m4a" },
+                            { "word": "កាផា", "emoji": "", "Audio": "audio/P_1_3/8.m4a" },
+                            { "word": "សំណើ", "emoji": "", "Audio": "audio/P_1_3/9.m4a" },
+                            { "word": "ចៅបូ", "emoji": "", "Audio": "audio/P_1_3/10.m4a" },
+                            { "word": "សរសរ", "emoji": "", "Audio": "audio/P_1_3/11.m4a" }
+                        ]
+                    }                    
+                ]
+}

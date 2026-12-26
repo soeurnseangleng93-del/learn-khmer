@@ -1,0 +1,23 @@
+{
+    "id": "lesson1",
+    "title": "មេរៀនទី១: ព្យញ្ជនៈផ្សំស្រៈ",
+    "category": [
+                    {
+                    "name": "6 ព្យញ្ជនៈ ជឈញ ផ្សំស្រៈ",
+                    "words": [
+                        { "word": "ញោះ", "emoji": "", "Audio": "" },
+                        { "word": "ជឿ", "emoji": "", "Audio": "" },
+                        { "word": "ឈរ", "emoji": "", "Audio": "" },
+                        { "word": "ញាំ", "emoji": "", "Audio": "" },
+                        { "word": "ឈឺ", "emoji": "", "Audio": "" },
+                        { "word": "បូជា", "emoji": "", "Audio": "" },
+                        { "word": "ញញួរ", "emoji": "", "Audio": "" },
+                        { "word": "ជំងឺ", "emoji": "", "Audio": "" },
+                        { "word": "ជីតា", "emoji": "", "Audio": "" },
+                        { "word": "ឈូឆរ", "emoji": "", "Audio": "" },
+                        { "word": "គោញី", "emoji": "", "Audio": "" },
+                        { "word": "ឈើគគីរ", "emoji": "", "Audio": "" }
+                         ]
+                  } 
+                ]      
+}
